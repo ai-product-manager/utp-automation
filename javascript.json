@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Semana 1",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Bienvenidos al curso de <b>JavaScript Avanzado</b>. En esta primera semana revisaremos los fundamentos esenciales: tipos de datos, variables, constantes, sintaxis y estructuras de control (condicionales y try-catch). También exploraremos la ejecución de eventos básicos para dar interactividad a nuestras aplicaciones.</p><p>&nbsp;</p><p>Los invito a consultar el sílabo del curso para conocer los contenidos y el sistema de evaluación. ¡Empecemos con fuerza!</p><p>&nbsp;</p><p><i>\"Cada comienzo es una oportunidad para construir algo grande.\"</i></p>",
+    "publishAt": "2026-03-23 06:00:00"
+  },
+  {
+    "title": "Semana 2",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Continuamos con nuestro aprendizaje. Esta semana nos enfocaremos en <b>operadores avanzados</b>: números (IEEE 754, bigint), operadores lógicos, de asignación y la potente sintaxis Spread. Además, profundizaremos en métodos y propiedades matemáticas.</p><p>&nbsp;</p><p><i>\"La práctica constante es el puente entre saber y dominar.\"</i></p>",
+    "publishAt": "2026-03-30 06:00:00"
+  },
+  {
+    "title": "Semana 3",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Entramos al <b>manejo avanzado de cadenas</b>. Revisaremos técnicas de extracción, búsqueda, interpolación y el uso de expresiones regulares para validar datos de manera profesional.</p><p>&nbsp;</p><p><i>\"La claridad en el código refleja la claridad en el pensamiento.\"</i></p>",
+    "publishAt": "2026-04-06 06:00:00"
+  },
+  {
+    "title": "Semana 4",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Esta semana trabajaremos con <b>objetos y arreglos</b>. Veremos iteraciones modernas, notación JSON, colecciones, mapas y el uso del operador flecha (arrow functions) para un código más limpio.</p><p>&nbsp;</p><p><i>\"El orden en los datos permite la libertad en la creatividad.\"</i></p>",
+    "publishAt": "2026-04-13 06:00:00"
+  },
+  {
+    "title": "Semana 5",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Llegamos a nuestra semana de <b>recapitulación e integración</b>. Es momento de consolidar lo aprendido mediante la elaboración de algoritmos complejos. <b>Recuerden que esta semana rendimos la PRÁCTICA CALIFICADA 1</b>.</p><p>&nbsp;</p><p><i>\"La maestría se demuestra en la capacidad de integrar el conocimiento.\"</i></p>",
+    "publishAt": "2026-04-20 06:00:00"
+  },
+  {
+    "title": "Semana 6",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Iniciamos la Unidad 2 explorando el entorno de <b>NodeJS</b> y los fundamentos de <b>TypeScript</b>. Aprenderemos a configurar nuestro ambiente de desarrollo profesional.</p><p>&nbsp;</p><p><i>\"Para construir software moderno, hay que dominar las herramientas modernas.\"</i></p>",
+    "publishAt": "2026-04-27 06:00:00"
+  },
+  {
+    "title": "Semana 7",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Entramos al ecosistema de <b>Angular</b>. Revisaremos la creación de proyectos, directivas de atributos y estructurales, e integración con Bootstrap.</p><p>&nbsp;</p><p><i>\"La estructura es la clave de la escalabilidad.\"</i></p>",
+    "publishAt": "2026-05-04 06:00:00"
+  },
+  {
+    "title": "Semana 8",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Continuamos con <b>Angular</b>: navegación, rutas, pipes y el manejo de formularios. Estas herramientas son fundamentales para crear experiencias de usuario robustas.</p><p>&nbsp;</p><p><i>\"Un buen diseño es aquel que fluye sin esfuerzo.\"</i></p>",
+    "publishAt": "2026-05-11 06:00:00"
+  },
+  {
+    "title": "Semana 9",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Aprenderemos a conectar nuestras apps con el mundo exterior mediante <b>servicios en Angular</b> y el consumo de servicios REST.</p><p>&nbsp;</p><p><i>\"Conectar datos es conectar realidades.\"</i></p>",
+    "publishAt": "2026-05-18 06:00:00"
+  },
+  {
+    "title": "Semana 10",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Semana de <b>integración de Angular</b>. Aplicaremos navegación, componentes y servicios en un proyecto sólido. <b>Prepárense para la PRÁCTICA CALIFICADA 2</b>.</p><p>&nbsp;</p><p><i>\"El éxito es la suma de pequeños esfuerzos repetidos.\"</i></p>",
+    "publishAt": "2026-05-25 06:00:00"
+  },
+  {
+    "title": "Semana 11",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Iniciamos la Unidad 3 con <b>React</b>. Exploraremos JSX, TSX y la filosofía de componentes que domina la industria actual.</p><p>&nbsp;</p><p><i>\"React nos enseña a pensar en componentes, no solo en páginas.\"</i></p>",
+    "publishAt": "2026-06-01 06:00:00"
+  },
+  {
+    "title": "Semana 12",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Seguimos con <b>React</b> enfocándonos en navegación, componentes avanzados y validación de formularios.</p><p>&nbsp;</p><p><i>\"La simplicidad es la máxima sofisticación.\"</i></p>",
+    "publishAt": "2026-06-08 06:00:00"
+  },
+  {
+    "title": "Semana 13",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Descubriremos el poder de los <b>Hooks en React</b>: State, Context, Ref y Resource Hooks. La clave para manejar el estado de forma eficiente.</p><p>&nbsp;</p><p><i>\"Los hooks son la magia que da vida al estado funcional.\"</i></p>",
+    "publishAt": "2026-06-15 06:00:00"
+  },
+  {
+    "title": "Semana 14",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Aprenderemos a consumir <b>servicios en React</b> utilizando Fetch API, Axios y Alova para manejar datos en tiempo real.</p><p>&nbsp;</p><p><i>\"La comunicación efectiva es el corazón de las aplicaciones modernas.\"</i></p>",
+    "publishAt": "2026-06-22 06:00:00"
+  },
+  {
+    "title": "Semana 15",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Semana de <b>integración con React</b>. Uniremos navegación, componentes, hooks y servicios. <b>Recuerden rendir su PRÁCTICA CALIFICADA 3</b>.</p><p>&nbsp;</p><p><i>\"La consistencia es lo que transforma el promedio en excelencia.\"</i></p>",
+    "publishAt": "2026-06-29 06:00:00"
+  },
+  {
+    "title": "Semana 16",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Expandimos nuestra visión con <b>Vue.js y Next.js</b>. Analizaremos sus conceptos, comparativas y cuándo elegir cada uno para nuestros proyectos.</p><p>&nbsp;</p><p><i>\"Elegir la herramienta adecuada es la mitad del trabajo.\"</i></p>",
+    "publishAt": "2026-07-06 06:00:00"
+  },
+  {
+    "title": "Semana 17",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Finalizamos nuestros temas técnicos con <b>Express JS</b> en el servidor. Aprenderemos a crear aplicaciones completas desde el Backend.</p><p>&nbsp;</p><p><i>\"Un servidor sólido es el soporte de una gran experiencia.\"</i></p>",
+    "publishAt": "2026-07-13 06:00:00"
+  },
+  {
+    "title": "Semana 18",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Llegamos al final del camino. Esta semana rendiremos el <b>EXAMEN FINAL</b>. Ha sido un gusto acompañarlos en este proceso de aprendizaje.</p><p>&nbsp;</p><p><i>\"El aprendizaje es un tesoro que seguirá a su dueño a todas partes.\"</i></p>",
+    "publishAt": "2026-07-20 06:00:00"
+  }
+]

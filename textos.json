@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Semana 5",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Iniciamos la Unidad 2 analizando la potencia de los <b>Preprocesadores CSS</b>: tipos, configuración y aplicaciones técnicas[cite: 37].</p><p>&nbsp;</p><p><i>\"Automatizar es ganar tiempo para crear.\"</i></p>",
+    "publishAt": "2026-04-20 07:00:00"
+  },
+  {
+    "title": "Semana 6",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Esta semana nos enfocaremos en <b>LESS</b>: introducción, instalación, sintaxis y aplicaciones prácticas para un código eficiente[cite: 38]. No falten a nuestra sesión en vivo.</p><p>&nbsp;</p><p><i>\"Menos código, más impacto.\"</i></p>",
+    "publishAt": "2026-04-27 07:00:00"
+  },
+  {
+    "title": "Semana 7",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Trabajaremos con <b>SASS</b>. Veremos su introducción, instalación y sintaxis para estructurar hojas de estilo profesionales[cite: 39]. ¡A seguir programando!</p><p>&nbsp;</p><p><i>\"La estructura es el cimiento de la escalabilidad.\"</i></p>",
+    "publishAt": "2026-05-04 07:00:00"
+  },
+  {
+    "title": "Semana 8",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Llegamos a la octava semana con nuestra <b>PRÁCTICA CALIFICADA 2</b>[cite: 64]. Es el momento de integrar el uso de preprocesadores en sus proyectos maquetados.</p><p>&nbsp;</p><p><i>\"Tu código habla de tu disciplina.\"</i></p>",
+    "publishAt": "2026-05-11 07:00:00"
+  },
+  {
+    "title": "Semana 9",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>¡Le daremos vida a la web! Empezamos la Unidad 3 revisando tipos de <b>animaciones web</b>, propiedades y sus aplicaciones directas[cite: 46].</p><p>&nbsp;</p><p><i>\"El movimiento atrae el ojo, pero la fluidez cautiva el alma.\"</i></p>",
+    "publishAt": "2026-05-18 07:00:00"
+  },
+  {
+    "title": "Semana 10",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Profundizaremos en conceptos de <b>transiciones y transformaciones</b>, analizando sus propiedades y aplicaciones creativas[cite: 46].</p><p>&nbsp;</p><p><i>\"La transformación digital empieza por los detalles.\"</i></p>",
+    "publishAt": "2026-05-25 07:00:00"
+  },
+  {
+    "title": "Semana 11",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Un reto del desarrollador es la consistencia. Esta semana estudiaremos la <b>compatibilidad entre navegadores</b> para asegurar que nuestras animaciones funcionen en todo entorno[cite: 47].</p><p>&nbsp;</p><p><i>\"La verdadera calidad es universal.\"</i></p>",
+    "publishAt": "2026-06-01 07:00:00"
+  },
+  {
+    "title": "Semana 12",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Semana de evaluación. En la <b>PRÁCTICA CALIFICADA 3</b> evaluaremos la aplicación de animaciones CSS avanzadas en el diseño web[cite: 64].</p><p>&nbsp;</p><p><i>\"La excelencia está en los detalles.\"</i></p>",
+    "publishAt": "2026-06-08 07:00:00"
+  },
+  {
+    "title": "Semana 13",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Iniciamos la Unidad 4 conociendo la definición y ventajas de los <b>Frameworks CSS</b> modernos[cite: 53]. Bienvenidos a la recta final del curso.</p><p>&nbsp;</p><p><i>\"No reinventes la rueda, mejórala.\"</i></p>",
+    "publishAt": "2026-06-15 07:00:00"
+  },
+  {
+    "title": "Semana 14",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Dominaremos <b>Bootstrap</b>: definición, ventajas y aplicaciones para un desarrollo ágil[cite: 53]. Practiquen los componentes de la librería.</p><p>&nbsp;</p><p><i>\"La rapidez no debe sacrificar la calidad.\"</i></p>",
+    "publishAt": "2026-06-22 07:00:00"
+  },
+  {
+    "title": "Semana 15",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Esta semana exploraremos <b>Tailwind CSS</b>: definición, usos y ventajas del diseño basado en utilidades[cite: 54].</p><p>&nbsp;</p><p><i>\"Diseña a la velocidad del pensamiento.\"</i></p>",
+    "publishAt": "2026-06-29 07:00:00"
+  },
+  {
+    "title": "Semana 16",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Estudiaremos <b>Material Design</b>: definición y aplicaciones en interfaces gráficas modernas[cite: 54].</p><p>&nbsp;</p><p><i>\"Un buen diseño es aquel que no necesita manual.\"</i></p>",
+    "publishAt": "2026-07-06 07:00:00"
+  },
+  {
+    "title": "Semana 17",
+    "description": "<p>Estimados alumnos,&nbsp;</p><p>&nbsp;</p><p>Cerramos nuestros temas técnicos con <b>Materialize</b>: definición, ventajas y aplicaciones prácticas[cite: 55]. Prepárense para el cierre del ciclo.</p><p>&nbsp;</p><p><i>\"La consistencia visual genera confianza.\"</i></p>",
+    "publishAt": "2026-07-13 07:00:00"
+  }
+]
