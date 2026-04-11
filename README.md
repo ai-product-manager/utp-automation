@@ -1,5 +1,6 @@
 # utp-automation
 
+```mermaid
 graph TD
     A([Inicio]) --> B{¿Tiene cuenta?}
     
